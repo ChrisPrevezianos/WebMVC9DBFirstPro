@@ -1,0 +1,472 @@
+[24-06-2026 01:20:50 INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [24-06-2026 01:20:51 INF] Now listening on: http://localhost:5166 
+ [24-06-2026 01:20:51 INF] Application started. Press Ctrl+C to shut down. 
+ [24-06-2026 01:20:51 INF] Hosting environment: Development 
+ [24-06-2026 01:20:51 INF] Content root path: C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp 
+ [24-06-2026 01:23:11 INF] Request starting HTTP/1.1 GET http://localhost:5166/ - null null 
+ [24-06-2026 01:23:11 WRN] Failed to determine the https port for redirect. 
+ [24-06-2026 01:23:11 INF] Executing endpoint 'SchoolApp.Controllers.HomeController.Index (SchoolApp)' 
+ [24-06-2026 01:23:12 INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.HomeController (SchoolApp). 
+ [24-06-2026 01:23:13 INF] Executing ViewResult, running view Index. 
+ [24-06-2026 01:23:14 INF] Executed ViewResult - view Index executed in 1369.5026ms. 
+ [24-06-2026 01:23:14 INF] Executed action SchoolApp.Controllers.HomeController.Index (SchoolApp) in 1617.449ms 
+ [24-06-2026 01:23:14 INF] Executed endpoint 'SchoolApp.Controllers.HomeController.Index (SchoolApp)' 
+ [24-06-2026 01:23:14 INF] Request finished HTTP/1.1 GET http://localhost:5166/ - 200 null text/html; charset=utf-8 3922.5319ms 
+ [24-06-2026 01:23:14 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:23:14 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:23:14 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:23:14 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:23:15 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:23:15 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:23:15 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:23:15 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 631.5039ms 
+ [24-06-2026 01:23:15 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 633.7948ms 
+ [24-06-2026 01:23:15 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:23:15 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:23:15 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:23:15 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:23:15 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:23:15 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:15 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 195.6661ms 
+ [24-06-2026 01:23:15 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 853.0363ms 
+ [24-06-2026 01:23:15 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 853.0387ms 
+ [24-06-2026 01:23:15 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 809.9684ms 
+ [24-06-2026 01:23:18 INF] Request starting HTTP/1.1 GET http://localhost:5166/favicon.ico - null null 
+ [24-06-2026 01:23:18 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:19 INF] Sending file. Request path: 'favicon.ico'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\4zehdbl3uv-{0}-61n19gt1b8-61n19gt1b8.gz' 
+ [24-06-2026 01:23:19 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:23:19 INF] Request finished HTTP/1.1 GET http://localhost:5166/favicon.ico - 200 5463 image/x-icon 145.2264ms 
+ [24-06-2026 01:24:08 INF] Request starting HTTP/1.1 GET http://localhost:5166/Teacher/Signup - null null 
+ [24-06-2026 01:24:08 INF] Executing endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:24:08 INF] Route matched with {action = "Signup", controller = "Teacher"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Signup() on controller SchoolApp.Controllers.TeacherController (SchoolApp). 
+ [24-06-2026 01:24:12 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [24-06-2026 01:24:12 INF] Executing ViewResult, running view Signup. 
+ [24-06-2026 01:24:12 INF] Executed ViewResult - view Signup executed in 316.9822ms. 
+ [24-06-2026 01:24:12 INF] Executed action SchoolApp.Controllers.TeacherController.Signup (SchoolApp) in 3944.0338ms 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/Teacher/Signup - 200 null text/html; charset=utf-8 4033.6423ms 
+ [24-06-2026 01:24:12 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:24:12 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:24:12 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:24:12 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:24:12 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:24:12 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:24:12 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:24:12 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 67.4082ms 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 72.2958ms 
+ [24-06-2026 01:24:12 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:24:12 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:24:12 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 57.2814ms 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 116.3938ms 
+ [24-06-2026 01:24:12 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 134.507ms 
+ [24-06-2026 01:24:12 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:24:12 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:24:12 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 162.6482ms 
+ [24-06-2026 01:25:49 INF] Request starting HTTP/1.1 POST http://localhost:5166/Teacher/Signup - application/x-www-form-urlencoded 422 
+ [24-06-2026 01:25:49 INF] Executing endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:25:50 INF] Route matched with {action = "Signup", controller = "Teacher"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Signup(SchoolApp.DTO.TeacherSignupDTO) on controller SchoolApp.Controllers.TeacherController (SchoolApp). 
+ [24-06-2026 01:25:50 INF] Executing ViewResult, running view Signup. 
+ [24-06-2026 01:25:50 INF] Executed ViewResult - view Signup executed in 37.5286ms. 
+ [24-06-2026 01:25:50 INF] Executed action SchoolApp.Controllers.TeacherController.Signup (SchoolApp) in 326.1751ms 
+ [24-06-2026 01:25:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:25:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:25:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:25:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 POST http://localhost:5166/Teacher/Signup - 200 null text/html; charset=utf-8 888.1834ms 
+ [24-06-2026 01:25:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:25:50 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:25:50 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:25:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:25:50 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:25:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:25:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 97.0341ms 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 106.8411ms 
+ [24-06-2026 01:25:50 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:25:50 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 91.0588ms 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 94.7314ms 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 135.4869ms 
+ [24-06-2026 01:25:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 125.504ms 
+ [24-06-2026 01:26:38 INF] Request starting HTTP/1.1 POST http://localhost:5166/Teacher/Signup - application/x-www-form-urlencoded 440 
+ [24-06-2026 01:26:38 INF] Executing endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:26:38 INF] Route matched with {action = "Signup", controller = "Teacher"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Signup(SchoolApp.DTO.TeacherSignupDTO) on controller SchoolApp.Controllers.TeacherController (SchoolApp). 
+ [24-06-2026 01:26:49 INF] Executed DbCommand (2,505ms) [Parameters=[@username='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[Lastname], [u].[Password], [u].[RoleId], [u].[Username], [r].[Id], [r].[Name]
+FROM [Users] AS [u]
+INNER JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [24-06-2026 01:26:50 INF] Executed DbCommand (285ms) [Parameters=[@p0='?' (Size = 50), @p1='?' (Size = 50), @p2='?' (Size = 50), @p3='?' (Size = 60), @p4='?' (DbType = Int32), @p5='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Firstname], [Lastname], [Password], [RoleId], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5); 
+ [24-06-2026 01:26:50 INF] Executed DbCommand (42ms) [Parameters=[@p6='?' (Size = 50), @p7='?' (Size = 20), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Teachers] ([Institution], [PhoneNumber], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p6, @p7, @p8); 
+ [24-06-2026 01:26:50 INF] Teacher SchoolApp.Models.Teacher signed up successfully. 
+ [24-06-2026 01:26:50 INF] Executing RedirectResult, redirecting to /. 
+ [24-06-2026 01:26:50 INF] Executed action SchoolApp.Controllers.TeacherController.Signup (SchoolApp) in 11540.6625ms 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 POST http://localhost:5166/Teacher/Signup - 302 0 null 11603.5002ms 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/ - null null 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'SchoolApp.Controllers.HomeController.Index (SchoolApp)' 
+ [24-06-2026 01:26:50 INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.HomeController (SchoolApp). 
+ [24-06-2026 01:26:50 INF] Executing ViewResult, running view Index. 
+ [24-06-2026 01:26:50 INF] Executed ViewResult - view Index executed in 3.3055ms. 
+ [24-06-2026 01:26:50 INF] Executed action SchoolApp.Controllers.HomeController.Index (SchoolApp) in 15.3491ms 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'SchoolApp.Controllers.HomeController.Index (SchoolApp)' 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/ - 200 null text/html; charset=utf-8 68.8219ms 
+ [24-06-2026 01:26:50 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:26:50 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 358.2428ms 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 352.2852ms 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:26:50 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:26:50 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:26:50 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:26:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 130.167ms 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 422.6369ms 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 122.7689ms 
+ [24-06-2026 01:26:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:26:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 73.2011ms 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/ - null null 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'SchoolApp.Controllers.HomeController.Index (SchoolApp)' 
+ [24-06-2026 01:32:30 INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.HomeController (SchoolApp). 
+ [24-06-2026 01:32:30 INF] Executing ViewResult, running view Index. 
+ [24-06-2026 01:32:30 INF] Executed ViewResult - view Index executed in 10.9394ms. 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:32:30 INF] Executed action SchoolApp.Controllers.HomeController.Index (SchoolApp) in 37.187ms 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'SchoolApp.Controllers.HomeController.Index (SchoolApp)' 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/ - 200 null text/html; charset=utf-8 117.2973ms 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 84.1045ms 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 74.7744ms 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 79.4186ms 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 86.0836ms 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 86.3792ms 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 62.0496ms 
+ [24-06-2026 01:32:30 INF] Request starting HTTP/1.1 GET http://localhost:5166/favicon.ico - null null 
+ [24-06-2026 01:32:30 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Sending file. Request path: 'favicon.ico'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\4zehdbl3uv-{0}-61n19gt1b8-61n19gt1b8.gz' 
+ [24-06-2026 01:32:30 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:30 INF] Request finished HTTP/1.1 GET http://localhost:5166/favicon.ico - 200 5463 image/x-icon 26.3569ms 
+ [24-06-2026 01:32:41 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Login - null null 
+ [24-06-2026 01:32:41 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:32:41 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:32:41 INF] Executing ViewResult, running view Login. 
+ [24-06-2026 01:32:42 INF] Executed ViewResult - view Login executed in 343.3733ms. 
+ [24-06-2026 01:32:42 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 350.3145ms 
+ [24-06-2026 01:32:42 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:32:42 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Login - 200 null text/html; charset=utf-8 380.2187ms 
+ [24-06-2026 01:32:49 INF] Request starting HTTP/1.1 POST http://localhost:5166/User/Login - application/x-www-form-urlencoded 247 
+ [24-06-2026 01:32:49 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:32:49 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SchoolApp.DTO.UserLoginDTO) on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:32:49 INF] Executed DbCommand (186ms) [Parameters=[@username='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[Lastname], [u].[Password], [u].[RoleId], [u].[Username], [r].[Id], [r].[Name]
+FROM [Users] AS [u]
+INNER JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [24-06-2026 01:32:49 INF] User with username thanasis verified for login 
+ [24-06-2026 01:32:50 INF] AuthenticationScheme: Cookies signed in. 
+ [24-06-2026 01:32:50 INF] Executing RedirectResult, redirecting to /User. 
+ [24-06-2026 01:32:50 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 634.2307ms 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 POST http://localhost:5166/User/Login - 302 0 null 673.8115ms 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/User - null null 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Index (SchoolApp)' 
+ [24-06-2026 01:32:50 INF] Route matched with {action = "Index", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:32:50 INF] Executing RedirectResult, redirecting to /Teacher. 
+ [24-06-2026 01:32:50 INF] Executed action SchoolApp.Controllers.UserController.Index (SchoolApp) in 6.001ms 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Index (SchoolApp)' 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/User - 302 0 null 51.0345ms 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/Teacher - null null 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'SchoolApp.Controllers.TeacherController.Index (SchoolApp)' 
+ [24-06-2026 01:32:50 INF] Route matched with {action = "Index", controller = "Teacher"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.TeacherController (SchoolApp). 
+ [24-06-2026 01:32:50 INF] Executing ViewResult, running view Index. 
+ [24-06-2026 01:32:50 INF] Executed ViewResult - view Index executed in 51.3808ms. 
+ [24-06-2026 01:32:50 INF] Executed action SchoolApp.Controllers.TeacherController.Index (SchoolApp) in 55.6596ms 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'SchoolApp.Controllers.TeacherController.Index (SchoolApp)' 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/Teacher - 200 null text/html; charset=utf-8 72.6481ms 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:32:50 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:32:50 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:32:50 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:32:50 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:32:50 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 47.5011ms 
+ [24-06-2026 01:32:50 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 56.4992ms 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 57.0986ms 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 72.5408ms 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 54.4382ms 
+ [24-06-2026 01:32:50 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 59.8827ms 
+ [24-06-2026 01:32:58 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Logout - null null 
+ [24-06-2026 01:32:58 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Logout (SchoolApp)' 
+ [24-06-2026 01:32:58 INF] Route matched with {action = "Logout", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:32:58 INF] AuthenticationScheme: Cookies signed out. 
+ [24-06-2026 01:32:58 INF] User thanasis logged out successfully. 
+ [24-06-2026 01:32:58 INF] Executing RedirectResult, redirecting to /User/Login. 
+ [24-06-2026 01:32:58 INF] Executed action SchoolApp.Controllers.UserController.Logout (SchoolApp) in 12.7224ms 
+ [24-06-2026 01:32:58 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Logout (SchoolApp)' 
+ [24-06-2026 01:32:58 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Logout - 302 0 null 49.4398ms 
+ [24-06-2026 01:32:58 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Login - null null 
+ [24-06-2026 01:32:58 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:32:58 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:32:58 INF] Executing ViewResult, running view Login. 
+ [24-06-2026 01:32:58 INF] Executed ViewResult - view Login executed in 4.0808ms. 
+ [24-06-2026 01:32:58 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 9.6875ms 
+ [24-06-2026 01:32:58 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:32:58 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Login - 200 null text/html; charset=utf-8 45.3544ms 
+ [24-06-2026 01:33:32 INF] Request starting HTTP/1.1 GET http://localhost:5166/Teacher/Signup - null null 
+ [24-06-2026 01:33:32 INF] Executing endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:33:32 INF] Route matched with {action = "Signup", controller = "Teacher"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Signup() on controller SchoolApp.Controllers.TeacherController (SchoolApp). 
+ [24-06-2026 01:33:32 INF] Executing ViewResult, running view Signup. 
+ [24-06-2026 01:33:32 INF] Executed ViewResult - view Signup executed in 11.5831ms. 
+ [24-06-2026 01:33:32 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:33:32 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:33:32 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:33:33 INF] Executed action SchoolApp.Controllers.TeacherController.Signup (SchoolApp) in 69.0822ms 
+ [24-06-2026 01:33:33 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'SchoolApp.Controllers.TeacherController.Signup (SchoolApp)' 
+ [24-06-2026 01:33:33 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:33:33 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:33:33 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/Teacher/Signup - 200 null text/html; charset=utf-8 141.8537ms 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 77.4648ms 
+ [24-06-2026 01:33:33 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 93.0327ms 
+ [24-06-2026 01:33:33 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 106.0417ms 
+ [24-06-2026 01:33:33 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 165.3162ms 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 115.8577ms 
+ [24-06-2026 01:33:33 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:33 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 70.8384ms 
+ [24-06-2026 01:33:36 INF] Request starting HTTP/1.1 GET http://localhost:5166/Student/Signup - null null 
+ [24-06-2026 01:33:36 INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user. 
+ [24-06-2026 01:33:36 INF] AuthenticationScheme: Cookies was challenged. 
+ [24-06-2026 01:33:36 INF] Request finished HTTP/1.1 GET http://localhost:5166/Student/Signup - 302 0 null 45.5771ms 
+ [24-06-2026 01:33:36 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Login?ReturnUrl=%2FStudent%2FSignup - null null 
+ [24-06-2026 01:33:36 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:36 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:36 INF] Executing ViewResult, running view Login. 
+ [24-06-2026 01:33:36 INF] Executed ViewResult - view Login executed in 4.2035ms. 
+ [24-06-2026 01:33:36 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 10.7395ms 
+ [24-06-2026 01:33:36 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:36 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Login?ReturnUrl=%2FStudent%2FSignup - 200 null text/html; charset=utf-8 31.6021ms 
+ [24-06-2026 01:33:39 INF] Request starting HTTP/1.1 GET http://localhost:5166/Student/Signup - null null 
+ [24-06-2026 01:33:39 INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user. 
+ [24-06-2026 01:33:39 INF] AuthenticationScheme: Cookies was challenged. 
+ [24-06-2026 01:33:39 INF] Request finished HTTP/1.1 GET http://localhost:5166/Student/Signup - 302 0 null 27.8162ms 
+ [24-06-2026 01:33:39 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Login?ReturnUrl=%2FStudent%2FSignup - null null 
+ [24-06-2026 01:33:39 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:39 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:39 INF] Executing ViewResult, running view Login. 
+ [24-06-2026 01:33:39 INF] Executed ViewResult - view Login executed in 5.68ms. 
+ [24-06-2026 01:33:39 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 40.9859ms 
+ [24-06-2026 01:33:39 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:39 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Login?ReturnUrl=%2FStudent%2FSignup - 200 null text/html; charset=utf-8 78.3848ms 
+ [24-06-2026 01:33:48 INF] Request starting HTTP/1.1 POST http://localhost:5166/User/Login - application/x-www-form-urlencoded 244 
+ [24-06-2026 01:33:48 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:48 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SchoolApp.DTO.UserLoginDTO) on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:48 INF] Executed DbCommand (5ms) [Parameters=[@username='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[Lastname], [u].[Password], [u].[RoleId], [u].[Username], [r].[Id], [r].[Name]
+FROM [Users] AS [u]
+INNER JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [24-06-2026 01:33:49 ERR] Authentication failed for username chris. Exception of type 'SchoolApp.Exceptions.EntityNotAuthorizedException' was thrown. 
+ [24-06-2026 01:33:49 INF] AuthenticationScheme: Cookies signed in. 
+ [24-06-2026 01:33:49 INF] Executing RedirectResult, redirecting to /User. 
+ [24-06-2026 01:33:49 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 207.2667ms 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 POST http://localhost:5166/User/Login - 302 0 null 236.8655ms 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/User - null null 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Index (SchoolApp)' 
+ [24-06-2026 01:33:49 INF] Route matched with {action = "Index", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:49 INF] Executing RedirectResult, redirecting to /Teacher. 
+ [24-06-2026 01:33:49 INF] Executed action SchoolApp.Controllers.UserController.Index (SchoolApp) in 7.6628ms 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Index (SchoolApp)' 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/User - 302 0 null 34.0896ms 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/Teacher - null null 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'SchoolApp.Controllers.TeacherController.Index (SchoolApp)' 
+ [24-06-2026 01:33:49 INF] Route matched with {action = "Index", controller = "Teacher"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller SchoolApp.Controllers.TeacherController (SchoolApp). 
+ [24-06-2026 01:33:49 INF] Executing ViewResult, running view Index. 
+ [24-06-2026 01:33:49 INF] Executed ViewResult - view Index executed in 4.7315ms. 
+ [24-06-2026 01:33:49 INF] Executed action SchoolApp.Controllers.TeacherController.Index (SchoolApp) in 19.958ms 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'SchoolApp.Controllers.TeacherController.Index (SchoolApp)' 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/Teacher - 200 null text/html; charset=utf-8 61.9961ms 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - null null 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - null null 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Request starting HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Sending file. Request path: 'css/site.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\66ge2ivv9s-{0}-b9sayid5wm-b9sayid5wm.gz' 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Sending file. Request path: 'SchoolApp.styles.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\s540ikfqau-{0}-u3ce8ku2l9-u3ce8ku2l9.gz' 
+ [24-06-2026 01:33:49 INF] Sending file. Request path: 'lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\2tyat2mso8-{0}-o1o13a6vjx-o1o13a6vjx.gz' 
+ [24-06-2026 01:33:49 INF] Sending file. Request path: 'lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\rftl3cvc7h-{0}-493y06b0oq-493y06b0oq.gz' 
+ [24-06-2026 01:33:49 INF] Sending file. Request path: 'lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\i7b4cwcesm-{0}-46ein0sx1k-46ein0sx1k.gz' 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 700 text/css 98.4572ms 
+ [24-06-2026 01:33:49 INF] Sending file. Request path: 'js/site.js'. Physical path: 'C:\Users\User\source\repos\CF9\WebMVC9DBFirstPro\SchoolApp\obj\Debug\net10.0\compressed\snzxafazuf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz' 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint' 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 264 text/javascript 124.4509ms 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/jquery/dist/jquery.min.js - 200 87576 text/javascript 135.6985ms 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80764 text/javascript 138.6574ms 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/lib/bootstrap/dist/css/bootstrap.min.css - 200 232871 text/css 151.7404ms 
+ [24-06-2026 01:33:49 INF] Request finished HTTP/1.1 GET http://localhost:5166/SchoolApp.styles.css?v=NpOK1M7QWvL5o23OAEWWTFzRBnSZ6oaZYgIcqQsGL2s - 200 1142 text/css 135.1596ms 
+ [24-06-2026 01:33:54 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Logout - null null 
+ [24-06-2026 01:33:54 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Logout (SchoolApp)' 
+ [24-06-2026 01:33:54 INF] Route matched with {action = "Logout", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:54 INF] AuthenticationScheme: Cookies signed out. 
+ [24-06-2026 01:33:54 INF] User chris logged out successfully. 
+ [24-06-2026 01:33:54 INF] Executing RedirectResult, redirecting to /User/Login. 
+ [24-06-2026 01:33:54 INF] Executed action SchoolApp.Controllers.UserController.Logout (SchoolApp) in 13.1571ms 
+ [24-06-2026 01:33:54 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Logout (SchoolApp)' 
+ [24-06-2026 01:33:54 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Logout - 302 0 null 40.242ms 
+ [24-06-2026 01:33:54 INF] Request starting HTTP/1.1 GET http://localhost:5166/User/Login - null null 
+ [24-06-2026 01:33:54 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:54 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:54 INF] Executing ViewResult, running view Login. 
+ [24-06-2026 01:33:54 INF] Executed ViewResult - view Login executed in 8.3291ms. 
+ [24-06-2026 01:33:54 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 18.1854ms 
+ [24-06-2026 01:33:54 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:54 INF] Request finished HTTP/1.1 GET http://localhost:5166/User/Login - 200 null text/html; charset=utf-8 77.981ms 
+ [24-06-2026 01:33:59 INF] Request starting HTTP/1.1 POST http://localhost:5166/User/Login - application/x-www-form-urlencoded 245 
+ [24-06-2026 01:33:59 INF] Executing endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:59 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SchoolApp.DTO.UserLoginDTO) on controller SchoolApp.Controllers.UserController (SchoolApp). 
+ [24-06-2026 01:33:59 INF] Executed DbCommand (5ms) [Parameters=[@username='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[Lastname], [u].[Password], [u].[RoleId], [u].[Username], [r].[Id], [r].[Name]
+FROM [Users] AS [u]
+INNER JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [24-06-2026 01:33:59 ERR] Authentication failed for username thanas. Exception of type 'SchoolApp.Exceptions.EntityNotAuthorizedException' was thrown. 
+ [24-06-2026 01:33:59 INF] Executing ViewResult, running view Login. 
+ [24-06-2026 01:33:59 INF] Executed ViewResult - view Login executed in 4.0852ms. 
+ [24-06-2026 01:33:59 INF] Executed action SchoolApp.Controllers.UserController.Login (SchoolApp) in 29.2361ms 
+ [24-06-2026 01:33:59 INF] Executed endpoint 'SchoolApp.Controllers.UserController.Login (SchoolApp)' 
+ [24-06-2026 01:33:59 INF] Request finished HTTP/1.1 POST http://localhost:5166/User/Login - 200 null text/html; charset=utf-8 65.6579ms 
+ [24-06-2026 01:35:50 INF] Application is shutting down... 
+ 
